@@ -1,0 +1,16 @@
+Twemoji Country Flags — TwemojiCountryFlags.woff2
+=================================================
+
+This 78 KB font is a subset of "Twemoji Mozilla", distributed by the
+country-flag-emoji-polyfill package (v0.1.4, MIT licensed):
+https://github.com/koala-interactive/country-flag-emoji-polyfill
+
+The glyphs are Twemoji graphics, copyright Twitter, Inc. and other
+contributors, licensed under CC-BY 4.0:
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/twitter/twemoji
+
+It is bundled with REVO and used offline only. The @font-face rule in
+public/styles.css restricts it with unicode-range U+1F1E6-1F1FF, so it is
+used solely for country-flag sequences; every other character keeps the
+normal Windows typography (Segoe UI) and Segoe UI Emoji.
